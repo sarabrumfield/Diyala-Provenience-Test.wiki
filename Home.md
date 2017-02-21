@@ -1,0 +1,1 @@
+Welcome to the Unprovenienced-Diyala wiki! Here you will find the cleaned Old Akkadian atf files from Eshnunna, Tutub, Tell Suleimah, Kish, Girsu and "Diyala" used in keyword analysis to estimate the provenience of the "Diyala" materials.
